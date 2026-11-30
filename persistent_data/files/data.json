@@ -1,0 +1,13 @@
+{
+  "course": {
+    "name": "Mobile App Dev",
+    "instructor": {
+      "name": "Dr. Smith",
+      "room": "EN4210"
+    }
+  },
+  "students": [
+    {"id": "633001", "name": "John"},
+    {"id": "633002", "name": "Mary"}
+  ]
+}

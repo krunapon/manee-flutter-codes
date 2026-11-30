@@ -12,6 +12,9 @@
       <excludeFolder url="file://$MODULE_DIR$/manee_basic_widgets/.dart_tool" />
       <excludeFolder url="file://$MODULE_DIR$/manee_basic_widgets/.pub" />
       <excludeFolder url="file://$MODULE_DIR$/manee_basic_widgets/build" />
+      <excludeFolder url="file://$MODULE_DIR$/manee_files_demos/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/manee_files_demos/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/manee_files_demos/build" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
